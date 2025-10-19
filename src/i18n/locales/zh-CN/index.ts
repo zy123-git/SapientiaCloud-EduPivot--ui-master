@@ -1,0 +1,21 @@
+import app from './app'
+import common from './common'
+import auth from './auth'
+import menu from './menu'
+import profile from './profile'
+import settings from './settings'
+import teacher from './teacher'
+import student from './student'
+import course from './course'
+
+export default {
+    app,
+    common,
+    auth,
+    menu,
+    profile,
+    settings,
+    teacher,
+    student,
+    course
+} 
